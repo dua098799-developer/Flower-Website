@@ -1,0 +1,40 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 15px;
+    background-color: #fbe2ec;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    line-height: 5;
+    font-size: 24px;
+    font-weight: bold;
+    color: #d94f83;
+}
+.link {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.link {
+    font-size: 18px;
+}
+button {
+    background-color: #d94f83;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+}
+
+.index a {
+    padding: 5px 12px;
+    font-size: 12px;
+    text-decoration: none;
+    background-color: #d94f83;
+    color: white;
+    border-radius: 20px;
+}
